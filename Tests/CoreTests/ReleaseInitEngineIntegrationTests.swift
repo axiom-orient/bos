@@ -191,7 +191,7 @@ struct ReleaseInitEngineIntegrationTests {
                     name: "daycraft",
                     release: .init(
                         primaryLanguage: "ko-KR",
-                        matchGitURL: "https://github.com/axiom-orient/AppStoreConnect"
+                        matchGitURL: "https://github.com/axiom-orient/moSigning"
                     )
                 ),
                 environment: env
@@ -201,7 +201,7 @@ struct ReleaseInitEngineIntegrationTests {
         let matchfile = root.appending(path: "fastlane/Matchfile")
         let metadata = root.appending(path: "fastlane/metadata/ko-KR/release_notes.txt")
         let matchfileContent = try String(contentsOf: matchfile, encoding: .utf8)
-        #expect(matchfileContent.contains("git_url(\"https://github.com/axiom-orient/AppStoreConnect\")"))
+        #expect(matchfileContent.contains("git_url(\"https://github.com/axiom-orient/moSigning\")"))
         #expect(FileManager.default.fileExists(atPath: metadata.path(percentEncoded: false)))
     }
 }

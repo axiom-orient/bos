@@ -320,7 +320,7 @@ struct ReleaseCheckEngineIntegrationTests {
                     name: "daycraft",
                     release: .init(
                         primaryLanguage: "en-US",
-                        matchGitURL: "https://github.com/axiom-orient/AppStoreConnect"
+                        matchGitURL: "https://github.com/axiom-orient/moSigning"
                     )
                 ),
                 environment: env,
@@ -329,7 +329,7 @@ struct ReleaseCheckEngineIntegrationTests {
         )
 
         #expect(runner.commands == [
-            ["git", "ls-remote", "https://github.com/axiom-orient/AppStoreConnect", "HEAD"]
+            ["git", "ls-remote", "https://github.com/axiom-orient/moSigning", "HEAD"]
         ])
     }
 

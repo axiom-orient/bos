@@ -116,7 +116,7 @@ struct SchemaValidationTests {
             "primaryLanguage": "ko-KR",
             "sku": "axiom-orient.daycraft.04805b02",
             "appStoreAppId": "1234567890",
-            "matchGitURL": "https://github.com/axiom-orient/AppStoreConnect"
+            "matchGitURL": "https://github.com/axiom-orient/moSigning"
           },
           "featurePattern": {
             "sourcesInterface": true,
@@ -194,7 +194,7 @@ struct SchemaValidationTests {
                 primaryLanguage: "ko-KR",
                 sku: "axiom-orient.daycraft.04805b02",
                 appStoreAppId: "1234567890",
-                matchGitURL: "https://github.com/axiom-orient/AppStoreConnect"
+                matchGitURL: "https://github.com/axiom-orient/moSigning"
             ),
             featurePattern: .init(sourcesInterface: true, designFolder: false),
             rules: try .init(

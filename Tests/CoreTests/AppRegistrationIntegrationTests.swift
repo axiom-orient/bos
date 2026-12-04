@@ -26,7 +26,7 @@ struct AppRegistrationIntegrationTests {
                             primaryLanguage: "ko-KR",
                             sku: "blueprint.sku",
                             appStoreAppId: "1234567890",
-                            matchGitURL: "https://github.com/axiom-orient/AppStoreConnect"
+                            matchGitURL: "https://github.com/axiom-orient/moSigning"
                         )
                     )
                 )
@@ -45,7 +45,7 @@ struct AppRegistrationIntegrationTests {
                     release: .init(primaryLanguage: "ko-KR")
                 ),
                 blueprint: try makeBlueprint(),
-                environment: requiredEnvironment(matchGitURL: "https://github.com/axiom-orient/AppStoreConnect")
+                environment: requiredEnvironment(matchGitURL: "https://github.com/axiom-orient/moSigning")
             )
         )
 
@@ -54,14 +54,14 @@ struct AppRegistrationIntegrationTests {
         #expect(result.metadata.appleTeamId == "A1B2C3D4E5")
         #expect(result.metadata.primaryLanguage == "ko-KR")
         #expect(result.metadata.sku == "blueprint.sku")
-        #expect(result.metadata.matchGitURL == "https://github.com/axiom-orient/AppStoreConnect")
+        #expect(result.metadata.matchGitURL == "https://github.com/axiom-orient/moSigning")
         #expect(result.bundleIdStatus == .created)
         #expect(result.appStatus == .existing)
         #expect(result.appStoreAppId == "1234567890")
         #expect(result.syncedProfile.identity.appName == "Blueprint Name")
         #expect(result.syncedProfile.release.sku == "blueprint.sku")
         #expect(result.syncedProfile.release.appStoreAppId == "1234567890")
-        #expect(result.syncedProfile.release.matchGitURL == "https://github.com/axiom-orient/AppStoreConnect")
+        #expect(result.syncedProfile.release.matchGitURL == "https://github.com/axiom-orient/moSigning")
 
         let logPath = try #require(result.artifacts.first(where: { $0.hasSuffix(".log") }))
         let log = try String(contentsOfFile: logPath, encoding: .utf8)
